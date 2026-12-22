@@ -61,6 +61,7 @@ Network traffic analysis focusing on DNS and ICMP protocols
 
 ## 📜 Certifications
 
+- 🎓 ISC2 Certified in Cybersecurity (CC) — Exam passed; final certification processing pending
 - ✅ Google Cybersecurity Professional Certificate — Coursera, 2026
 - 🎯 CompTIA Security+ — In Progress
 - 🎯 TryHackMe SOC Level 1 — In Progress
